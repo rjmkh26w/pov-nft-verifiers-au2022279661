@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pov-nft-verifiers-au2022279661.vercel.app/sitemap.xml
